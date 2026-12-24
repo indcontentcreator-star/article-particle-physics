@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Particle Physics</title>
+
+<style>
+@font-face {
+    font-family: 'Youth Touch';
+    src: url('YouthTouch.ttf');
+}
+
+body {
+    background-color: powderblue;
+    font-family: 'Youth Touch', cursive;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    color: #111;
+}
+
+.masthead {
+    background-color: MediumPurple;
+    text-align: center;
+    padding: 15px;
+    border: 4px solid black;
+    margin-bottom: 10px;
+}
+
+.masthead h1 {
+    margin: 0;
+    font-size: 46px;
+}
+
+.sub-header {
+    display: flex;
+    justify-content: space-between;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+    padding: 5px 10px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.banner-text {
+    background-color: MediumPurple;
+    text-align: center;
+    padding: 15px;
+    border: 2px solid black;
+    line-height: 1.5;
+}
+
+.newspaper-row {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    align-items: stretch;
+}
+
+.side-img {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+    flex-shrink: 0;
+    border: 3px solid black;
+}
+
+.image-stack {
+    width: 350px;
+    max-width: 100%;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.media-figure {
+    margin: 0;
+    width: 100%;
+}
+
+.media-figure img {
+    width: 100%;
+    display: block;
+    box-sizing: border-box;
+    border: 3px solid black;
+}
+
+.media-figure figcaption {
+    background-color: MediumPurple;
+    border: 3px solid black;
+    border-top: none;
+    padding: 8px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.card {
+    background-color: MediumPurple;
+    padding: 15px;
+    border: 2px solid black;
+    flex: 1;
+    line-height: 1.45;
+    box-sizing: border-box;
+}
+
+.card-inner {
+    border: 2px solid black;
+    padding: 12px 14px;
+    margin-top: 10px;
+}
+
+.card-inner > :first-child {
+    margin-top: 0;
+}
+
+.card-inner > :last-child {
+    margin-bottom: 0;
+}
+
+.video-link {
+    margin-top: 6px;
+    margin-bottom: 14px;
+    padding-top: 6px;
+    border-top: 1px dashed black;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.video-link a {
+    color: #000;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.video-link a:hover {
+    background-color: powderblue;
+}
+
+.aftermath-card {
+    min-height: 520px;
+    line-height: 1.75;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card h2 {
+    margin-top: 0;
+    text-align: center;
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+    font-size: 22px;
+}
+
+.card ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+@media (max-width: 760px) {
+    .newspaper-row {
+        flex-direction: column;
+    }
+
+    .side-img,
+    .image-stack {
+        width: 100%;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Masthead -->
+<div class="masthead">
+    <h1><b><i>⚛️Particle Physics⚛️</i></b></h1>
+    <p style="margin:5px 0 0 0;"><b>All About Particle Physics & The Standard Model</b></p>
+</div>
+
+<div class="sub-header">
+    <span>Issue #1</span>
+    <span>December 2026</span>
+    <span>Science Report</span>
+</div>
+
+<!-- Lead Summary -->
+<p style="text-align:center;">
+<b><i><mark>Particle physics, also known as high-energy physics, studies the tiniest particles of matter and the physics about them.</mark></i></b>
+</p>
+
+<!-- Overview Box -->
+<div class="newspaper-row">
+    <div class="card">
+        <h2>Minuscule building blocks</h2>
+        <div class="card-inner">
+            <p style="text-align: center; margin: 0;">
+                Elementary particles are the smallest building blocks of everything, and they are not made of anything smaller.<br>
+                Scientists organize them in a chart called the Standard Model.<br>
+                It splits particles into two main groups: matter particles (fermions) and force-carrying particles (bosons).<br>
+                Quarks and leptons make up matter, while gauge bosons carry the electromagnetic, weak, and strong forces.<br>
+                The Higgs boson is connected to the field that gives other particles their mass.
+            </p>
+            <p class="video-link" style="text-align: center;">
+                ▶ <b>Watch:</b> <a href="https://www.youtube.com/watch?v=Unl1jXFnzgo" target="_blank" rel="noopener noreferrer">The Standard Model of Particle Physics: A Triumph of Science (Quanta Magazine)</a>
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- Diagram and Primary Report -->
+<div class="newspaper-row">
+
+    <img src="standard-model.png.png"
+         alt="The Standard Model of Particle Physics"
+         class="side-img">
+
+    <div class="card">
+        <h2>How Scientists Study Particles</h2>
+        <div class="card-inner">
+            <p>
+                Physicists use giant machines called particle accelerators to smash particles together at super high speeds. This lets them recreate the conditions from right after the Big Bang to learn how the universe started.
+            </p>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="http://www.youtube.com/watch?v=vIeRLeQq7V4" target="_blank" rel="noopener noreferrer">Particle Accelerators: How They Work (Science ABC)</a>
+            </p>
+            <p>
+                The largest accelerator is the Large Hadron Collider (LHC). It sends beams of protons racing in opposite directions inside a huge underground tunnel. When they crash, special detectors track where the new pieces go and measure their energy and charge.
+            </p>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="https://www.youtube.com/watch?v=oWpy0SAAI6E" target="_blank" rel="noopener noreferrer">How Does the Large Hadron Collider Work? (Ars Technica)</a>
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<!-- Aftermath of the Big Bang Section + Stacked Detector & Collision Images -->
+<div class="newspaper-row">
+    <div class="card aftermath-card">
+        <h2>Aftermath of the Big Bang</h2>
+        <div class="card-inner">
+            <p>
+                Right after the Big Bang, the universe was like a giant, super-hot soup. There was so much heat and energy everywhere that quarks and other tiny particles just zoomed around freely and colided into each other. It wasn't until the universe stretched out fast and cooled down that quarks could finally bond together to create protons and neutrons. To learn how the universe started and how matter was made, scientists use huge particle accelerators that make more energy than anything else on Earth.
+            </p>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="http://www.youtube.com/watch?v=9JRAvyPXMo0" target="_blank" rel="noopener noreferrer">Quark–Gluon Plasma Explained (Fruit Storytellers)</a>
+            </p>
+            <p>
+                When scientists shoot protons at each other and look at the tiny pieces that fly out, they make a tiny, super-short copy of the world from right after the Big Bang. Because of this, particle physics doesn't just tell us what the smallest bits of matter are today—it also helps us figure out what the universe was like 13.8 billion years ago and how it grew into what we see now, even though no humans were around back then.
+            </p>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="https://www.youtube.com/watch?v=4Ra9oaLouGU" target="_blank" rel="noopener noreferrer">How Did the First Atom Form? Big Bang Nucleosynthesis (Arvin Ash)</a>
+            </p>
+            <p>
+                Even now, scientists are still finding clues about how those first few seconds worked—like why normal matter won out over antimatter and how invisible dark matter fits into the picture.
+            </p>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="http://www.youtube.com/watch?v=sxxUmo83oRI" target="_blank" rel="noopener noreferrer">What Happened After the Big Bang? (Science Across Scales)</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="image-stack">
+        <figure class="media-figure">
+            <img src="cern-detector.png.png"
+                 alt="Inside the Large Hadron Collider detector">
+            <figcaption>
+                Inside the Large Hadron Collider: A scientist inspects a massive particle detector at CERN. © CERN
+            </figcaption>
+        </figure>
+
+        <figure class="media-figure">
+            <img src="collision-tracks.png.png"
+                 alt="Particle collision tracks in a detector">
+            <figcaption>
+                Artistic representation of two particles colliding and creating new particles that fly out in all directions. © CERN
+            </figcaption>
+        </figure>
+    </div>
+</div>
+
+<!-- Four Fundamental Forces -->
+<div class="newspaper-row">
+    <div class="card">
+        <h2>Four fundamental forces</h2>
+        <div class="card-inner">
+            <p>
+                Particles push, pull, and interact through four main forces. From strongest to weakest, they are the strong nuclear force, the electromagnetic force, the weak nuclear force, and gravity.
+1. <b>Strong nuclear force:</b> This is a super-strong pulling force, but it only works over really tiny distances. It glues protons and neutrons together inside the center of an atom. Not every particle feels it—electrons and neutrinos skip right past it.
+2. <b>Electromagnetic force:</b> This force can reach across huge distances (basically forever), though it's about 100 times weaker than the strong force. It works on particles with electric charge, and it can either pull things together (opposites attract) or push them apart (same charges repel). Magnetism is tied into this too, and James Clerk Maxwell figured out they're really two sides of the same force. It's a big reason atoms stay shaped and molecules stick together.
+3. <b>Weak nuclear force:</b> Just like it sounds, this one is weak and only works at super-short ranges. It shows up when tiny particles break down or when neutrinos bump into things—for example, it lets a neutron turn into a proton, an electron, and an electron neutrino. It's actually a huge deal because it helps stars cook up new atomic nuclei inside their cores.
+4. <b>Gravity:</b> Like electromagnetism, gravity can stretch on forever, yet it's way, way weaker than the strong force—by far the weakest of the four. It's always a pull, and it acts on anything with mass. Isaac Newton's rules explain it pretty well for everyday things, and heavier/bigger stuff feels it the most.
+            </p>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="https://www.youtube.com/watch?v=669QUJrF4u0" target="_blank" rel="noopener noreferrer">The Four Fundamental Forces of Nature - Origin &amp; Function (Arvin Ash)</a>
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- Information Columns -->
+<div class="newspaper-row">
+
+    <div class="card">
+        <h2>Matter Particles (Fermions)</h2>
+        <div class="card-inner">
+            <ul>
+                <li><b>Quarks</b> (up, down, charm, strange, top, bottom) group together to build bigger particles like protons and neutrons.</li>
+                <li><b>Charged leptons</b> (electron, muon, tau) feel the electromagnetic and weak forces, but not the strong force.</li>
+                <li><b>Neutrinos</b> have no electric charge and almost no mass. They mostly only interact through the weak force and gravity.</li>
+            </ul>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="https://www.youtube.com/watch?v=_1S6KfMzOH8" target="_blank" rel="noopener noreferrer">Fermions and Bosons (Fermilab)</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Force Particles (Bosons)</h2>
+        <div class="card-inner">
+            <ul>
+                <li><b>Gluons</b> carry the strong force, which holds quarks and atomic nuclei together.</li>
+                <li><b>Photons</b> carry the electromagnetic force (like light) and have zero mass.</li>
+                <li><b>W and Z bosons</b> carry the weak force, which causes radioactive decay.</li>
+                <li><b>Higgs boson</b> gives evidence of the Higgs field, which gives particles their mass.</li>
+            </ul>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="https://www.youtube.com/watch?v=mYcLuWHzfmE" target="_blank" rel="noopener noreferrer">The Map of Particle Physics | The Standard Model Explained (Domain of Science)</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Unanswered Questions</h2>
+        <div class="card-inner">
+            <ul>
+                <li><b>Gravity:</b> The Standard Model still cannot explain how gravity works at the tiny particle level.</li>
+                <li><b>Dark matter:</b> Space observations show there is invisible matter in the universe that isn't on the chart yet.</li>
+                <li><b>Neutrino mass:</b> Experiments prove neutrinos have a tiny amount of mass, which scientists are still trying to explain.</li>
+            </ul>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="https://www.youtube.com/watch?v=6etTERFUlUI" target="_blank" rel="noopener noreferrer">The Absurd Search For Dark Matter (Veritasium)</a>
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<!-- Thorium Nuclear Clock Article -->
+<div class="newspaper-row">
+    <div class="card">
+        <h2>Probing ultralight dark matter at the mega-planck scale with the thorium nuclear clock</h2>
+        <div class="card-inner">
+            <p>
+                Ultralight dark matter is expected to induce oscillations of nuclear parameters. These oscillations are characterized by extremely weak couplings or high suppression scales, with the Planck scale – the characteristic scale of quantum gravity – serving as a natural benchmark. Probing this phenomenon requires systems with exceptional sensitivity to shifts in nuclear energies. The uniquely low-energy nuclear isomeric transition in 229Th provides such sensitivity: it directly probes the nuclear interaction and, owing to a near cancellation between electromagnetic and nuclear contributions, its response to changes in nuclear structure is greatly amplified. We devise and perform a new type of ultrasensitive search for dark matter which uses the precision nuclear spectroscopy at JILA to set the strongest bounds in the mass range 10−21 eV ≲ mDM ≲ 10−19 eV. Our results probe effective interaction scales exceeding 106 times the Planck scale (the Mega-Planck scale) and establish the 229Th system as the leading probe of dark matter couplings to the nuclear sector.<br>
+- Jason Arakawa, Jack F. Doyle, Elina Fuchs, Jacob S. Higgins, Fiona Kirk, Kai Li, Tian Ooi, Gilad Perez, Wolfram Ratzinger, Marianna S. Safronova, Thorsten Schumm, Jun Ye &amp; Chuankun Zhang
+            </p>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="https://www.youtube.com/watch?v=6g8wVyTslTQ" target="_blank" rel="noopener noreferrer">Could This Nuclear Clock Finally Find Dark Matter?</a>
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- Neutrinos & Dark Matter Article + Stacked Diagrams -->
+<div class="newspaper-row">
+    <div class="card">
+        <h2>Neutrinos and the origins of particle dark matter</h2>
+        <div class="card-inner">
+            <p>
+                Despite four decades of null results, the experimental quest to discover a dark matter particle continues. Although confidence in the leading candidate — the weakly interacting massive particle — is waning, its early successes still shape current experimental approaches and theoretical expectations: from underground detectors in Europe, China and the USA to modern theories of how the large-scale cosmic structure formed. This Perspective traces the origin of this particle-based paradigm to a critical predecessor: the neutrino-dominated Universe. Proposed in the early 1970s as a solution to anomalies in the understanding of extra-galactic mass, neutrinos became the leading explanation of ‘missing matter’ following experimental hints of neutrino mass in 1980. Although short-lived, the model’s coherent picture of cosmic evolution and structure formation set strong conceptual and methodological standards — providing critical impetus to the field of particle cosmology. Examining this history invites renewed reflection on how such past aims and expectations continue to guide the search for dark matter today.<br>
+- Jaco de Swart
+            </p>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="https://www.youtube.com/watch?v=RnUOR1p69cY" target="_blank" rel="noopener noreferrer">Are neutrinos dark matter? | Even Bananas (Fermilab)</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="image-stack">
+        <figure class="media-figure">
+            <img src="neutrino-branches.png.png"
+                 alt="Neutrino-dominated Universe branching diagram">
+            <figcaption>
+                Illustrative recreation of the Neutrino-dominated Universe branches discussed in the Perspective.
+            </figcaption>
+        </figure>
+
+        <figure class="media-figure">
+            <img src="muography-calibration.png.png"
+                 alt="Two-panel muography cross-calibration and Main to Reference ratio plot">
+            <figcaption>
+                Two-panel cross-calibration stability plot (binned mean ± SEM and Main/Reference ratio).
+            </figcaption>
+        </figure>
+    </div>
+</div>
+
+<div class="newspaper-row">
+    <div class="card">
+        <h2>Real-time dual-telescope normalization for improved density estimation in absorption muography</h2>
+        <div class="card-inner">
+            <p>Absorption muography infers path-averaged density from the attenuation of atmospheric muons. Transient flux variations driven by weather, solar activity, and geomagnetism bias sequential measurements that rely on a non-simultaneous background. Here we show a real-time dual-telescope normalization in which two identical plastic-scintillator telescopes operate in parallel, one viewing open sky as a reference and one viewing the target. Their count-rate ratio cancels common-mode flux changes and tracks detector drift. A 140-h no-target run yields a stable calibration, and stacked acrylic slabs give an empirical transmission–thickness curve. Applied to blind targets, the dual-telescope workflow recovers the densities of 20-cm aluminum and 10-cm stainless-steel blocks within uncertainties, whereas a single-telescope workflow shows systematic biases of +18.95% and −22.82%. A vertical stack of the two telescopes further improves common-mode rejection, reducing calibration ratio scatter from 7.6% to 3.3%. The method is model-independent, removes systematic density biases in any campaign where a simultaneous flux reference is feasible, and is directly applicable to field deployments.<br> - Hamid Basiri, Jun Matsushima, Masashi Kodama, Toshiyuki Yokota, Mohammed Y. Ali, Fateh Bouchaala, Ahmed Eleslambouly, Hiroyuki K. M. Tanaka, Eduardo Cortina Gil &amp; Andrea Giammanco</p>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="https://www.youtube.com/watch?v=7DKlSQDSQCE" target="_blank" rel="noopener noreferrer">Cosmic rays and the mummy's curse — Muon imaging explained (Fermilab)</a>
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- Foundation Model Article + Architecture Diagram -->
+<div class="newspaper-row">
+    <div class="card">
+        <h2>Foundation model for particle collision data analysis</h2>
+        <div class="card-inner">
+            <p>Data-intensive collider experiments increasingly require models that transfer across high-dimensional, partially observed measurements, yet most analyses still optimize separate models for each task. Here, to address this bottleneck, we introduce EVENET, an event-level foundation model pretrained on 500 million simulated collision events using self-supervised learning and physics-informed supervision. The model constructs a shared particle-cloud representation from the variable-length set of physics objects in each event. Across searches for heavy resonances and exotic Higgs decays, EVENET outperforms both established and state-of-the-art baselines, particularly in low-statistics regimes. We validate transfer to experimental data by rediscovering the ϒ meson in CMS Open Data. The pretrained model also supports precise extraction of quantum-correlation observables that remain stable under the tested systematic variations. Together, these results establish a reusable backbone for diverse collider analyses, improving downstream adaptation after a substantial one-time pretraining investment.<br> - Ting-Hsiang Hsu  (徐鼎翔), Baihong Zhou  (周柏宏), Qibin Liu  (刘齐斌), Yue Xu  (许悦), Shu Li  (李数), George Wei-Shu Hou  (侯維恕), Benjamin Nachman, Shih-Chieh Hsu  (徐士傑), Vinicius Mikuni, Yuan-Tang Chou  (周圓唐) &amp; Yulei Zhang  (张宇雷)</p>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="https://www.youtube.com/watch?v=8secHltMydc" target="_blank" rel="noopener noreferrer">AI &amp; Large Hadron Collider (LHC)</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="image-stack">
+        <figure class="media-figure">
+            <img src="evenet-architecture.png.png"
+                 alt="EVENET model backbone, generative decoders, and discriminative decoders architecture diagram">
+            <figcaption>
+                EVENET architecture overview: conditioning backbone, generative decoders (Sup-Gen, SS-Gen), and discriminative decoders (Cls, Asn, Seg).
+            </figcaption>
+        </figure>
+
+        <figure class="media-figure">
+            <img src="smith-purcell-symmetry.png.png"
+                 alt="Chiral Smith-Purcell field vector plots, grating schematic, radiation patterns, and mirror symmetry breaking diagram">
+            <figcaption>
+                Field vector distributions, 3D grating radiation patterns, and mirror symmetry breaking for chiral Smith–Purcell emission.
+            </figcaption>
+        </figure>
+    </div>
+</div>
+
+<!-- Chiral Smith-Purcell Article + Symmetry Diagram -->
+<div class="newspaper-row">
+    <div class="card">
+        <h2>Observation of inherent chiral Smith–Purcell effect via symmetry breaking</h2>
+        <div class="card-inner">
+            <p>The Smith–Purcell effect arises when charged particles move near a periodic structure, emitting radiation. Conventional approaches for generating chiral Smith–Purcell radiation rely on metasurface phase engineering or resonant mode interference, typically producing narrow-band, weakly chiral emission. Here, we introduce a resonance-interference-free mechanism that leverages the properties of the charged particles themselves. Using a non-chiral, non-resonant silicon grating, we demonstrate broadband, tunable Smith–Purcell radiation with high chirality, achieving a record-high degree of polarization of 0.87. This is enabled by converting the transverse spin angular momentum of electron-induced evanescent waves into a longitudinal form, producing opposite chirality at different azimuthal angles. Beam twisting or displacement offers precise control over chirality, paving the way for compact chiral light sources, advanced X-ray imaging, and integrated particle diagnostics platforms.<br> - Juan-Feng Zhu, Fei Chen, Jun-Xuan Chen, Junkang Shan, Ayan Nussupbekov, Febiana Tjiptoharsono, Xuan Dong, Mu Wang, Cheng-Wei Qiu, Zhaogang Dong, Ruwen Peng &amp; Lin Wu</p>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="http://www.youtube.com/watch?v=1byROxdenmU" target="_blank" rel="noopener noreferrer">Smith-Purcell Effect and Radiation Explained</a>
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="newspaper-row">
+    <div class="card">
+        <h2>Towards foundation-style models for energy-frontier heterogeneous neutrino detectors via self-supervised pretraining</h2>
+        <div class="card-inner">
+            <p>Accelerator-based neutrino physics is entering an energy-frontier regime in which interactions reach the tera-electronvolt scale and produce exceptionally dense, overlapping detector signatures. Event interpretation is impractical for conventional reconstruction and challenging for supervised models trained from scratch, particularly when labelled data are scarce and analyses span diverse objectives. Here we present a sparse Vision Transformer framework for learning reusable representations from heterogeneous detector data. Self-supervised pretraining combines masked-autoencoder reconstruction with relational voxel-level objectives for hierarchy, ghost and particle identification, followed by joint fine-tuning across classification and regression tasks. On simulated events from the proposed FASER calorimeter (FASERCAL) concept, pretraining improves neutrino-flavour and charm-quark identification, momentum regression and vertex reconstruction, with relational objectives providing further gains in topologically complex channels. Attribution and representation diagnostics show a more structured latent space, while detector-subsystem ablations recover physically plausible channel-dependent roles. With roughly 103 labelled events, the pretrained encoder matches the flavour-classification performance of scratch training with an order of magnitude more data. Cross-domain transfer is observed on public plastic-scintillator and liquid-argon benchmarks. A matched alternative-generator stress test shows stable flavour and kinematic performance while exposing charm tagging as generator sensitive. These results support self-supervised multimodal pretraining as a route towards reusable detector representations. We use ‘foundation-style’ in this restricted sense, rather than claiming a completed general-purpose detector foundation model.<br> - Saúl Alonso-Monsalve, Fabio Cufino, Umut Kose, Anna Mascellani &amp; André Rubbia</p>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="http://www.youtube.com/watch?v=fLlExLANhhM" target="_blank" rel="noopener noreferrer">FASER: First Observation of Collider Neutrinos at the LHC (CERN)</a>
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="newspaper-row">
+    <div class="card">
+        <h2>Particle collisions on a quantum computer</h2>
+        <div class="card-inner">
+            <p>Elementary particle physics rests on the discovery of particles produced in high-energy collider experiments. Now, a model collision above the threshold for particle production has been simulated on a quantum computer.<br> - Torsten V. Zache</p>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="http://www.youtube.com/watch?v=1aRI2B_DQcU" target="_blank" rel="noopener noreferrer">Quantum Simulation of Particle Collisions (Qiskit)</a>
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="newspaper-row">
+    <div class="card">
+        <h2>A single antimatter particle in a cage opens door to ‘revolutionary’ physics</h2>
+        <div class="card-inner">
+            <p>Physicists trap and cool down positron for months to measure its ‘magnetic moment’ with extraordinary precision. Physicists have now suspended a single positron — the antimatter equivalent of an electron — in mid-air and cooled it to its lowest possible energy state.<br> - Elizabeth Gibney</p>
+            <p class="video-link">
+                ▶ <b>Watch:</b> <a href="http://www.youtube.com/watch?v=W-bAl7SSOkE" target="_blank" rel="noopener noreferrer">How Do You Store Antimatter? The Geometry of a Penning Trap</a>
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- Source Footer -->
+<div class="newspaper-row">
+    <div class="card" style="text-align:center; font-size:14px;">
+        <div class="card-inner">
+            <p style="font-family: Arial, sans-serif; margin: 0; overflow-wrap: anywhere;">
+                <b>Source:</b> "An introduction to particle physics." MAX-PLANCK-GESELLSCHAFT. 2025.
+                <a href="https://www.mpg.de/25824544/basics-particle-physics" target="_blank" rel="noopener noreferrer">https://www.mpg.de/25824544/basics-particle-physics</a><br>
+                "11.2: Introduction to Particle Physics." LibreTexts PHYSICS. 2026.
+                <a href="https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/University_Physics_III_-_Optics_and_Modern_Physics_(OpenStax)/11:_Particle_Physics_and_Cosmology/11.02:_Introduction_to_Particle_Physics" target="_blank" rel="noopener noreferrer">https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/University_Physics_III_-_Optics_and_Modern_Physics_(OpenStax)/11:_Particle_Physics_and_Cosmology/11.02:_Introduction_to_Particle_Physics</a><br>
+                "Particle physics articles from across Nature Portfolio." Nature. 2026.
+                <a href="https://www.nature.com/subjects/particle-physics" target="_blank" rel="noopener noreferrer">https://www.nature.com/subjects/particle-physics</a>
+            </p>
+        </div>
+    </div>
+</div>
+</body>
+</html>
+
